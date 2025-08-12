@@ -6,7 +6,7 @@
 
 # --- Configuration ---
 ASSETS_DIR="assets"
-OUTPUT_FILE="lib/constants/app_assets.dart"
+OUTPUT_FILE="lib/core/constants/app_assets.dart"
 CLASS_NAME="AppAssets"
 
 # --- Script Start ---
