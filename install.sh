@@ -9,7 +9,7 @@ set -e
 # --- Configuration ---
 SCRIPT_NAME="generate-flutter-assets"
 INSTALL_DIR="$HOME/.local/bin"
-SCRIPT_URL="https://raw.githubusercontent.com/Mhd-Az100/dart-assets-class-gen/refs/heads/main/generate_assets.sh"
+SCRIPT_URL="https://raw.githubusercontent.com/jamal-and/dart-assets-class-gen/refs/heads/main/generate_assets.sh"
 UNINSTALLER_NAME="uninstall-flutter-assets"
 
 # --- Colors for Output ---
